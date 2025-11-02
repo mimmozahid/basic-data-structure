@@ -1,0 +1,58 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Node
+{
+    public:
+        int val;
+        Node* next;
+    
+    Node(int val)
+    {
+        this->val = val;
+        this->next = NULL;
+    }
+};
+
+void linked_list_insert(Node* &head, Node* &tail, int val)
+{
+    Node* newnode = new Node(val);
+    if(head == NULL)
+    {
+        head = newnode;
+        tail = newnode;
+        return;
+    }
+    tail->next = newnode;
+    tail = newnode;
+}
+
+void reverse_print(Node* tmp)
+{
+    if (tmp == NULL)
+    {
+        return;
+    }
+    reverse_print(tmp->next);
+    cout << tmp->val << endl;
+}
+
+int main()
+{
+    Node* head = NULL;
+    Node* tail = NULL;
+
+    while (true)
+    {
+        int val;
+        cin >> val;
+        if (val == -1)
+        {
+            break;
+        }
+        linked_list_insert(head, tail, val);
+    }
+    reverse_print(head);
+    
+    return 0;
+}

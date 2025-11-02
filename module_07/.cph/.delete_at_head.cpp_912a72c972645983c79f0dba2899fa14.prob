@@ -1,0 +1,1 @@
+{"name":"Local: delete_at_head","url":"/home/mim-mozahid/Desktop/Baseic Data Structure/module_07/delete_at_head.cpp","tests":[{"id":1755281720752,"input":"12 23 34 45 -1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/mim-mozahid/Desktop/Baseic Data Structure/module_07/delete_at_head.cpp","group":"local","local":true}

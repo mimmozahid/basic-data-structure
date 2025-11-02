@@ -1,0 +1,1 @@
+{"name":"Local: problem-04","url":"/home/mim-mozahid/Desktop/Baseic Data Structure/module_14.5/problem-04.cpp","tests":[{"id":1756827643509,"input":"5\n10 20 30 40 50\n","output":"50 40 30 20 10\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/mim-mozahid/Desktop/Baseic Data Structure/module_14.5/problem-04.cpp","group":"local","local":true}
